@@ -396,3 +396,33 @@ hr {
     font-weight: 500;
     color: var(--text-gray1);
 }
+
+.testimonials {
+    padding: 100px 310px;
+}
+
+.text-testimonials {
+    text-align: center;
+}
+
+.text-testimonials h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 167.5%;
+    letter-spacing: 2%;
+    color: var(--text-dark-blue1);
+}
+
+.text-testimonials p {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--text-gray1);
+    margin-bottom: 50px;
+}
+
+.testimonials-cards {
+    display: flex;
+    justify-content: center;
+}
