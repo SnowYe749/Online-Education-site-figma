@@ -401,7 +401,7 @@ hr {
 }
 
 .testimonials {
-    padding: 100px 310px;
+    padding: 100px 310px 0 310px;
 }
 
 .text-testimonials {
@@ -496,4 +496,40 @@ hr {
     height: 14px;
     border-radius: 50%;
     background-color: var(--text-gray3);
+}
+
+.courses {
+    padding: 58px 195px 0 195px;
+}
+
+.text-courses {
+    text-align: center;
+}
+
+.text-courses h2 {
+    font-family: "Jost", sans-serif;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 140%;
+    color: black;
+}
+
+.text-courses p {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--text-gray1);
+    margin-bottom: 65px;
+}
+
+.courses-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.img-user {
+    width: 464px;
+    height: 238px;
+    object-fit: cover;
 }
