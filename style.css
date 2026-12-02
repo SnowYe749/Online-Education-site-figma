@@ -12,7 +12,8 @@
     --text-gray: #ACACAC;
     --text-gray1: #8A8A8A;
     --text-gray2: #8E8E8E;  
-    --text-gray3: #C2C2C2;
+    --text-gray3: #868686;
+    --text-gray4: #C2C2C2;
     --text-dark-blue: #0F335E;
     --text-dark-blue1: #050C26;
 }
@@ -532,4 +533,19 @@ hr {
     width: 464px;
     height: 238px;
     object-fit: cover;
+    margin-bottom: 14px;
+}
+
+.courses-name {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+}
+
+.professor {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-gray3);
 }
