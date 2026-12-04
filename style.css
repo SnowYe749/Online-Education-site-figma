@@ -7,6 +7,7 @@
     --text-mint: #88CFE5;
     --text-white1: #B8E8F2;
     --text-white2: #FDF8EE;
+    --text-while3: #F9F9F9;
     --text-orange: #FF7426;
     --text-orange1: #FFA135;
     --text-gray: #ACACAC;
@@ -527,12 +528,14 @@ hr {
     display: flex;
     justify-content: center;
     gap: 30px;
+    margin-bottom: 159px;
 }
 
 .courses-card {
     width: 100%;
     max-width: 490px;
     padding: 14px 13px 19px 13px;
+    background-color: var(--text-while3);
     box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.1);
     border-radius: 14px;
 }
@@ -582,4 +585,33 @@ hr {
 .icons {
     display: flex;
     gap: 28px;
+}
+
+.newsletter-content {
+    width: 100%;
+    max-width: 1432px;
+    height: auto;
+    margin: 0 auto;
+    padding: 94px 0 113px 0;
+    background-color: var(--text-violett1);
+    text-align: center;
+    border-radius: 14px;
+}
+
+.h2-newsletter {
+    font-family: "Poppins", sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 144.5%;
+    letter-spacing: 2%;
+    color: white;
+    margin-bottom: 9px;
+}
+
+.p-newsletter {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+    margin-bottom: 41px;
 }
