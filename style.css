@@ -82,7 +82,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 100px 195px;
+    padding: 100px 195px 137px 195px;
     background-color: var(--text-white2);
 }
 
@@ -154,6 +154,14 @@
     outline: none;
     cursor: pointer;
     border-radius: 96px;
+}
+
+.hero-img img {
+    margin-bottom: 88px;
+}
+
+.skills {
+    margin-top: -137px;
 }
 
 .blocks {
