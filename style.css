@@ -79,11 +79,34 @@
 }
 
 .hero {
+    position: relative;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 100px 195px 137px 195px;
     background-color: var(--text-white2);
+}
+
+.ruler {
+    position: absolute;
+    left: 692px;
+    top: 100px;
+    width: 86.12px;
+    height: 132.53px;
+}
+
+.bubble-big {
+    position: absolute;
+    top: 143px;
+    left: 239px;
+    width: 42.96px;
+    height: 42.96px;
+}
+
+.bubble-small {
+    position: absolute;
+    top: 186px;
+    left: 286px;
 }
 
 .hero-text {
@@ -172,7 +195,7 @@
     padding: 70px 40px;
     margin: 0 auto;
     width: 100%;
-    max-width: 1432px;
+    max-width: 1432px
 }
 
 .block {
