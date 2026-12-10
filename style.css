@@ -267,7 +267,8 @@
 }
 
 .skills {
-    margin-top: -137px;
+    position: relative;
+    margin-top: -130px;
 }
 
 .blocks {
