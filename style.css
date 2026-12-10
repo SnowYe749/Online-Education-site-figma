@@ -106,16 +106,16 @@
 
 .bubble-big {
     position: absolute;
-    top: 113px;
-    left: 149px;
+    top: -90px;
+    left: -50px;
     width: 42.96px;
     height: 42.96px;
 }
 
 .bubble-small {
     position: absolute;
-    top: 156px;
-    left: 190px;
+    top: -50px;
+    left: -10px;
     width: 17.18px;
     height: 17.18px;
 }
@@ -171,21 +171,22 @@
 
 .lamp {
     position: absolute;
-    top: 0;
-    left: 1300px;
+    top: -130px;
+    left: 500px;
     width: 89.96px;
     height: 91.72px;
 }
 
 .computer {
     position: absolute;
-    top: 30px;
-    left: 1100px;
+    top: -60px;
+    left: 230px;
     width: 102.05px;
     height: 89.61px;
 }
 
 .hero-text {
+    position: relative;
     width: 50%;
     max-width: 586px;
 }
@@ -256,6 +257,7 @@
 }
 
 .hero-img {
+    position: relative;
     margin-bottom: 88px;
     z-index: 2;
 }
