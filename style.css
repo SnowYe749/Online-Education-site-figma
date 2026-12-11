@@ -326,7 +326,25 @@
 }
 
 .text-tracks {
+    position: relative;
     text-align: center;
+}
+
+.lamp-tracks {
+    position: absolute;
+    left: -60px;
+    top: 50px;
+    width: 117.6px;
+    height: 108.35px;
+}
+
+.arrow  {
+    position: absolute;
+    right: -80px;
+    top: 0;
+    width: 134.06px;
+    height: 138.61px;
+    transform: rotate(10deg);
 }
 
 .text-tracks h2 {
