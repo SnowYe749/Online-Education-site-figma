@@ -87,22 +87,11 @@
     background-color: var(--text-white2);
 }
 
-.ruler {
-    position: absolute;
-    left: 692px;
-    top: 50px;
-    width: 86.12px;
-    height: 132.53px;
+.hero-text {
+    position: relative;
+    width: 50%;
+    max-width: 586px;
 }
-
-.ruler1 {
-    position: absolute;
-    bottom: 130px;
-    left: 482px;
-    width: 152.61px;
-    height: 123.54px;
-}
-
 
 .bubble-big {
     position: absolute;
@@ -120,75 +109,28 @@
     height: 17.18px;
 }
 
+.ruler {
+    position: absolute;
+    right: 0;
+    top: -150px;
+    width: 86.12px;
+    height: 132.53px;
+}
+
+.ruler1 {
+    position: absolute;
+    bottom: -110px;
+    left: 250px;
+    width: 152.61px;
+    height: 123.54px;
+}
+
 .flask {
     position: absolute;
-    top: 630px;
-    left: 83px;
+    left: -80px;
+    bottom: -130px;
     width: 86.97px;
     height: 116.59px;
-}
-
-.circle {
-    position: absolute;
-    bottom: 160px;
-    right: 610px;
-    width: 76.01px;
-    height: 75.13px;
-}
-
-.large-circle {
-    position: absolute;
-    bottom: 420px;
-    right: 175px;
-    width: 408px;
-    height: 408px;
-    z-index: 1;
-}
-
-.globe {
-    position: absolute;
-    bottom: 250px;
-    right: 100px;
-    width: 93.51px;
-    height: 115.46px;
-}
-
-.pencil {
-    position: absolute;
-    right: 60px;
-    top: 330px;
-    width: 76.71px;
-    height: 76.71px;
-}
-
-.atom {
-    position: absolute;
-    right: 120px;
-    top: 0;
-    width: 78.56px;
-    height: 86.47px;
-}
-
-.lamp {
-    position: absolute;
-    top: -130px;
-    left: 500px;
-    width: 89.96px;
-    height: 91.72px;
-}
-
-.computer {
-    position: absolute;
-    top: -60px;
-    left: 230px;
-    width: 102.05px;
-    height: 89.61px;
-}
-
-.hero-text {
-    position: relative;
-    width: 50%;
-    max-width: 586px;
 }
 
 .hero-text h2 {
@@ -259,13 +201,71 @@
 .hero-img {
     position: relative;
     margin-bottom: 88px;
-    z-index: 2;
+}
+
+.computer {
+    position: absolute;
+    top: -60px;
+    left: 230px;
+    width: 102.05px;
+    height: 89.61px;
+}
+
+.lamp {
+    position: absolute;
+    top: -130px;
+    left: 500px;
+    width: 89.96px;
+    height: 91.72px;
+}
+
+.circle {
+    position: absolute;
+    bottom: -60px;
+    left: 400px;
+    width: 76.01px;
+    height: 75.13px;
+}
+
+.large-circle {
+    position: absolute;
+    right: -22px;
+    top: -60px;
+    width: 408px;
+    height: 408px;
+    z-index: 1;
+}
+
+.globe {
+    position: absolute;
+    right: -100px;
+    bottom: 20px;
+    width: 93.51px;
+    height: 115.46px;
+}
+
+.pencil {
+    position: absolute;
+    right: -150px;
+    bottom: 250px;
+    width: 76.71px;
+    height: 76.71px;
+}
+
+.atom {
+    position: absolute;
+    right: -100px;
+    top: -80px;
+    width: 78.56px;
+    height: 86.47px;
 }
 
 .hero-image {
+    position: relative;
     width: 890.14px;
     height: 543.95px;
     object-fit: cover;
+    z-index: 2;
 }
 
 .skills {
