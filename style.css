@@ -323,25 +323,25 @@
 .our-tracks {
     margin-top: 63px;
     padding: 0 195px;
-}
+    width: 100%;  
+}   
 
 .text-tracks {
-    position: relative;
     text-align: center;
-}
+}   
 
 .lamp-tracks {
     position: absolute;
-    left: -60px;
-    top: 50px;
+    top: -130px;
+    left: -100px;
     width: 117.6px;
     height: 108.35px;
 }
 
 .arrow  {
     position: absolute;
-    right: -80px;
-    top: 0;
+    top: -100px;
+    right: -130px;
     width: 134.06px;
     height: 138.61px;
     transform: rotate(10deg);
@@ -372,6 +372,7 @@
 }
 
 .track-card {
+    position: relative;
     width: 100%;
     max-width: 490px;
     padding: 13px 14px;
