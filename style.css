@@ -788,6 +788,7 @@ hr {
 }
 
 .newsletter-content {
+    position: relative;
     width: 100%;
     max-width: 1432px;
     height: auto;
@@ -796,6 +797,32 @@ hr {
     background-color: var(--text-violett1);
     text-align: center;
     border-radius: 14px;
+}
+
+.decorations {
+    position: absolute;
+    width: 233px;
+    height: 233px;
+}
+
+.circle-newsletter-1 {
+    left: -30px;
+    top: -40px;
+}
+
+.circle-newsletter-2 {
+    left: 10px;
+    top: -50px;
+}
+
+.circle-newsletter-3 {
+    right: 0;
+    top: -50px;
+}
+
+.circle-newsletter-4 {
+    top: -40px;
+    right: 0;
 }
 
 .h2-newsletter {
