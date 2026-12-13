@@ -618,6 +618,7 @@ hr {
 }
 
 .testimonials-card {
+    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -681,6 +682,22 @@ hr {
     height: 14px;
     border-radius: 50%;
     background-color: var(--text-gray3);
+}
+
+.arrow-testimonials {
+    position: absolute;
+    bottom: -160px;
+    left: -200px;
+    width: 144.06px;
+    height: 138.51px;
+}
+
+.planet-testimonianls {
+    position: absolute;
+    bottom: -150px;
+    right: -150px;
+    width: 120px;
+    height: 68px;
 }
 
 .courses {
