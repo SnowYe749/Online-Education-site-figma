@@ -801,28 +801,50 @@ hr {
 
 .decorations {
     position: absolute;
-    width: 233px;
-    height: 233px;
 }
 
 .circle-newsletter-1 {
     left: -30px;
     top: -40px;
+    width: 233px; 
+    height: 233px;
 }
 
 .circle-newsletter-2 {
     left: 10px;
     top: -50px;
+    width: 233px; 
+    height: 233px;    
 }
 
 .circle-newsletter-3 {
     right: 0;
     top: -50px;
+    width: 233px; 
+    height: 233px;    
 }
 
 .circle-newsletter-4 {
     top: -40px;
     right: 0;
+    width: 233px; 
+    height: 233px;    
+}
+
+.arrow-newsletter {
+    position: absolute;
+    bottom: 0;
+    left: 130px;
+    width: 154.06px;
+    height: 138.61px;
+}
+
+.lamp-newsletter {
+    position: absolute;
+    bottom: 30px;
+    right: 110px;
+    width: 117.6px;
+    height: 108.35px;
 }
 
 .h2-newsletter {
