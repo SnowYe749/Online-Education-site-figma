@@ -262,8 +262,9 @@
 
 .hero-image {
     position: relative;
-    width: 890.14px;
-    height: 543.95px;
+    max-width: 890.14px;
+    width: 100%;
+    height: auto;
     object-fit: cover;
     z-index: 2;
 }
@@ -998,4 +999,28 @@ hr {
     font-weight: 400;
     color: var(--text-gray5);
     padding: 21px 0 38px 0;
+}
+
+@media (max-width: 1440px) {
+    .header {
+        padding: 40px 160px;
+    }
+
+    .logo img {
+        width: 50px;
+        height: 40px;
+    }
+
+    .logo p {
+        font-size: 20px;
+    }
+
+    .navbar {
+        gap: 40px;
+    }
+
+    .btn-logo {
+        font-size: 20px;
+        padding: 12px 40px;
+    }
 }
