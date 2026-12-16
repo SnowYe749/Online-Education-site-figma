@@ -42,10 +42,11 @@
 .logo {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 7px;
 }
 
-.logo p {
+.logo a {
     font-size: 24px;
     color: var(--text-black);
     font-weight: 700;
@@ -71,7 +72,6 @@
     color: white;
     background-color: var(--text-violett1);
     padding: 18px 57px;
-    height: 65px;
     border: none;
     outline: none;
     cursor: pointer;
@@ -1003,7 +1003,7 @@ hr {
 
 @media (max-width: 1440px) {
     .header {
-        padding: 40px 160px;
+        padding: 20px 130px;
     }
 
     .logo img {
@@ -1011,7 +1011,7 @@ hr {
         height: 40px;
     }
 
-    .logo p {
+    .logo a {
         font-size: 20px;
     }
 
@@ -1019,8 +1019,58 @@ hr {
         gap: 40px;
     }
 
+    .navbar a {
+        font-size: 16px;
+    }
+
     .btn-logo {
-        font-size: 20px;
-        padding: 12px 40px;
+        font-size: 18px;
+        padding: 12px 50px;
+        border-radius: 180px;
+    }
+
+    .hero {
+        padding: 150px 150px 70px 150px;
+        gap: 60px;
+    }
+
+    .hero-text {
+        max-width: 450px;
+    }
+
+    .hero-text h2 {
+        font-size: 40px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        margin-bottom: 35px;
+    }
+
+    .form-input {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .input-search {
+        height: 60px;
+        font-size: 18px;
+        padding-left: 35px;
+
+        &::placeholder {
+            font-size: 15px;
+        }
+    }
+
+    .search-img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .btn-hero {
+        width: 130px;
+        height: 60px;
+        font-size: 18px;
+        border-radius: 80px;
     }
 }
