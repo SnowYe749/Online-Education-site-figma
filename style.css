@@ -534,7 +534,7 @@ hr {
 }
 
 .premium-photo {
-    width: 515px;
+    max-width: 515px;
     height: 644px;
     object-fit: cover;
     margin-bottom: -242px;
@@ -742,10 +742,12 @@ hr {
 }
 
 .img-user {
-    width: 464px;
+    width: 100%;
+    max-width: 464px;
     height: 238px;
     object-fit: cover;
     margin-bottom: 14px;
+    border-radius: 10px;
 }
 
 .courses-name {
@@ -914,7 +916,7 @@ hr {
 
 .footer-links {
     display: flex;
-    padding: 45px 0 0 196px;
+    padding: 45px 196px;
     border-bottom: 2px solid #B7B7B7;
 }
 
@@ -1051,13 +1053,21 @@ hr {
     .ruler1 {
         width: 120px;
         height: 90px;
-        bottom: -70px;
+        bottom: -80px;
     }
 
     .flask {
         width: 75px;
         height: 90px;
         bottom: -60px;
+    }
+
+    .hero-text h2 {
+        font-size: 50px;
+    }
+
+    .hero-text p {
+        font-size: 18px;
     }
 
     .blocks {
@@ -1067,6 +1077,119 @@ hr {
 
     .text-block h2 {
         font-size: 25px;
+    }
+
+    .text-tracks h2 {
+        font-size: 40px;
+    }
+
+    .text-tracks p {
+        font-size: 18px;
+        margin-bottom: 55px;
+    }
+
+    .premium-globe {
+        width: 85px;
+        height: 100px;
+    }
+
+    .premium-computer {
+        width: 90px;
+        height: 75px;
+    }
+
+    .premium-lamp {
+        width: 75px;
+        height: 75px;
+        left: 10px;
+    }
+
+    .premium-atom {
+        width: 65px;
+        height: 75px;
+    }
+
+    .premium-pencil {
+        width: 65px;
+        height: 65px;
+    }
+
+    .premium-photo {
+        height: 500px;
+    }
+
+    .h2-premium {
+        font-size: 50px;
+    }
+
+    .description-title {
+        font-size: 25px;
+    }
+
+    .description-text {
+        font-size: 22px;
+    }
+
+    .text-testimonials p {
+        font-size: 18px;
+    }
+
+    .text-courses h2 {
+        font-size: 40px;
+    }
+
+    .text-courses p {
+        font-size: 18px;
+        margin-bottom: 55px;
+    }
+
+    .courses-card {
+        max-width: 450px;
+    }
+
+    .h2-newsletter {
+        font-size: 35px;
+    }
+
+    .p-newsletter {
+        font-size: 18px;
+    }
+
+    .footer-links {
+        padding: 40px 180px;
+    }
+
+    .logo-footer h2 a {
+        font-size: 22px;
+    }
+
+    .book-store p {
+        font-size: 17px;
+    }
+
+    .footer-list {
+        gap: 100px;
+    }
+
+    .footer-column h2 {
+        margin-bottom: 25px;
+    }
+
+    .footer-column h2 a {
+        font-size: 22px;
+    }
+
+    .footer-column ul li {
+        margin-bottom: 24px;
+    }
+
+    .footer-column ul li a {
+        font-size: 17px;
+    }
+
+    .copy-right {
+        font-size: 17px;
+        padding: 17px 0 25px 0;
     }
 }
 
