@@ -565,7 +565,6 @@ hr {
     background-color: var(--text-violett1);
     border-radius: 23px;
     margin: 0 23px 34px 0;
-    
 }
 
 .description-image img {
@@ -1078,14 +1077,20 @@ hr {
     .text-block h2 {
         font-size: 25px;
     }
-
-    .text-tracks h2 {
-        font-size: 40px;
-    }
-
+    
     .text-tracks p {
         font-size: 18px;
         margin-bottom: 55px;
+    }
+
+    .lamp-tracks {
+        width: 100px;
+        height: 95px;
+    }
+
+    .arrow {
+        width: 100px;
+        height: 105px;
     }
 
     .premium-globe {
@@ -1118,6 +1123,17 @@ hr {
         height: 500px;
     }
 
+    .description-image {
+        width: 80px;
+        height: 80px;
+        padding: 20px;
+    }
+
+    .description-image img {
+        width: 40px;
+        height: 40px;
+    }
+
     .h2-premium {
         font-size: 50px;
     }
@@ -1130,17 +1146,43 @@ hr {
         font-size: 22px;
     }
 
-    .text-testimonials p {
-        font-size: 18px;
-    }
-
-    .text-courses h2 {
+    .text-tracks h2, .text-courses h2 {
         font-size: 40px;
     }
 
-    .text-courses p {
+    .testimonials-card {
+        padding: 25px 9px 25px 25px;
+    }
+
+    .rewiew {
+        font-size: 17px;
+    }
+
+    .arrow-testimonials {
+        width: 120px;
+        height: 110px;
+        bottom: -110px;
+    }
+
+    .planet-testimonianls {
+        width: 100px;
+        height: 50px;
+        bottom: -100px;
+    }
+
+    .active-dot {
+        width: 35px;
+        height: 10px;
+    }
+
+    .inactive-dot {
+        width: 10px;
+        height: 10px;
+    }
+
+    .text-courses p, .text-testimonials p {
         font-size: 18px;
-        margin-bottom: 55px;
+        margin-bottom: 50px;
     }
 
     .courses-card {
@@ -1149,6 +1191,21 @@ hr {
 
     .h2-newsletter {
         font-size: 35px;
+    }
+
+    .circle-newsletter-1, .circle-newsletter-2, .circle-newsletter-3, .circle-newsletter-4 {
+        width: 190px;
+        height: 190px;
+    }
+
+    .arrow-newsletter {
+        width: 130px;
+        height: 120px;
+    }
+
+    .lamp-newsletter {
+        width: 100px;
+        height: 95px;
     }
 
     .p-newsletter {
