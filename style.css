@@ -35,7 +35,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 50px 195px;
+    padding: 3.125rem clamp(2rem, 10.15625vw, 12.1875rem);
     background-color: var(--text-white2);
 }
 
@@ -1002,7 +1002,7 @@ hr {
     padding: 21px 0 38px 0;
 }
 
-@media (max-width: 1830px) {
+/* @media (max-width: 1830px) {
     .header {
         padding: 20px 130px;
     }
@@ -1303,4 +1303,4 @@ hr {
         font-size: 18px;
         border-radius: 80px;
     }
-}
+} */
