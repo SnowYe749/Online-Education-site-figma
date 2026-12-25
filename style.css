@@ -103,40 +103,40 @@
     position: absolute;
     top: -90px;
     left: -50px;
-    width: 42.96px;
-    height: 42.96px;
+    width: clamp(2rem, 2.2vw, 2.685rem);
+    height: auto;
 }
 
 .bubble-small {
     position: absolute;
     top: -50px;
     left: -10px;
-    width: 17.18px;
-    height: 17.18px;
+    width: clamp(0.80rem, 0.89vw, 1.07375rem);
+    height: auto;
 }
 
 .ruler {
     position: absolute;
     right: 0;
     top: -150px;
-    width: 86.12px;
-    height: 132.53px;
+    width: clamp(4.6rem, 4.48vw, 5.3825rem);
+    height: auto;
 }
 
 .ruler1 {
     position: absolute;
     bottom: -110px;
     left: 250px;
-    width: 152.61px;
-    height: 123.54px;
+    width: clamp(8.3rem, 7.94vw, 9.538125rem);
+    height: auto;
 }
 
 .flask {
     position: absolute;
     left: -80px;
     bottom: -130px;
-    width: 86.97px;
-    height: 116.59px;
+    width: clamp(4rem, 4.5vw, 5.435625rem);
+    height: auto;
 }
 
 .hero-text h2 {
@@ -215,32 +215,32 @@
     position: absolute;
     top: -60px;
     left: 230px;
-    width: 102.05px;
-    height: 89.61px;
+    width: clamp(5rem, 5.3vw, 6.375rem);
+    height: auto;
 }
 
 .lamp {
     position: absolute;
     top: -130px;
     left: 500px;
-    width: 89.96px;
-    height: 91.72px;
+    width: clamp(4rem, 4.6vw, 5.6225rem);
+    height: auto;
 }
 
 .circle {
     position: absolute;
     bottom: -60px;
     left: 400px;
-    width: 76.01px;
-    height: 75.13px;
+    width: clamp(3.5rem, 3.9vw, 4.750625rem);
+    height: auto;
 }
 
 .large-circle {
     position: absolute;
     right: -22px;
     top: -60px;
-    width: 408px;
-    height: 408px;
+    width: clamp(20rem, 21.25vw, 25.5rem);
+    height: auto;
     z-index: 1;
 }
 
@@ -248,24 +248,24 @@
     position: absolute;
     right: -100px;
     bottom: 20px;
-    width: 93.51px;
-    height: 115.46px;
+    width: clamp(4.5rem, 4.8vw, 5.8444rem);
+    height: auto;
 }
 
 .pencil {
     position: absolute;
     right: -150px;
     bottom: 250px;
-    width: 76.71px;
-    height: 76.71px;
+    width: clamp(3.75rem, 3.9vw, 4.794375rem);
+    height: auto;
 }
 
 .atom {
     position: absolute;
     right: -100px;
     top: -80px;
-    width: 78.56px;
-    height: 86.47px;
+    width: clamp(4rem, 4.09vw, 4.91rem);
+    height: auto;
 }
 
 .hero-image {
@@ -290,7 +290,7 @@
     padding: 70px 40px;
     margin: 0 auto;
     width: 100%;
-    max-width: 1432px
+    max-width: 1432px;
 }
 
 .block {
@@ -341,23 +341,23 @@
 
 .lamp-tracks {
     position: absolute;
-    top: -130px;
+    top: -120px;
     left: -100px;
-    width: 117.6px;
-    height: 108.35px;
+    width: clamp(6.5rem, 6.42vw, 7.35rem);
+    height: auto;
 }
 
 .arrow  {
     position: absolute;
     top: -100px;
     right: -130px;
-    width: 134.06px;
-    height: 138.61px;
+    width: clamp(7.6rem, 7.32vw, 8.37875rem);
+    height: auto;
     transform: rotate(10deg);
 }
 
 .text-tracks h2 {
-    font-size: 50px;
+    font-size: clamp(2.5rem, 2.7vw, 3.125rem);
     font-family: "Jost", sans-serif;
     font-weight: 600;
     line-height: 140%;
@@ -1011,52 +1011,6 @@ hr {
 }
 
 @media (max-width: 1830px) {
-    .ruler {
-        width: 80px;
-        height: 100px;
-    }
-
-    .hero-image {
-        max-width: 780px;
-    }
-
-    .computer {
-        width: 80px;
-        height: 75px;
-    }
-
-    .lamp {
-        width: 80px;
-        height: 70px;
-        left: 380px;
-        top: -110px;
-    }
-
-    .circle {
-        width: 65px;
-        height: 65px;
-        left: 310px;
-    }
-
-    .ruler1 {
-        width: 120px;
-        height: 90px;
-        bottom: -80px;
-    }
-
-    .flask {
-        width: 75px;
-        height: 90px;
-        bottom: -60px;
-    }
-
-    .hero-text h2 {
-        font-size: 50px;
-    }
-
-    .hero-text p {
-        font-size: 18px;
-    }
 
     .blocks {
         max-width: 1200px;
@@ -1064,22 +1018,12 @@ hr {
     }
 
     .text-block h2 {
-        font-size: 25px;
+        font-size: clamp(1.25rem, 1.36vw, 1.5625rem);
     }
     
     .text-tracks p {
         font-size: 18px;
         margin-bottom: 55px;
-    }
-
-    .lamp-tracks {
-        width: 100px;
-        height: 95px;
-    }
-
-    .arrow {
-        width: 100px;
-        height: 105px;
     }
 
     .premium-globe {
@@ -1090,73 +1034,6 @@ hr {
     .premium-computer {
         width: 90px;
         height: 75px;
-    }
-
-    .premium-lamp {
-        width: 75px;
-        height: 75px;
-        left: 10px;
-    }
-
-    .premium-atom {
-        width: 65px;
-        height: 75px;
-    }
-
-    .premium-pencil {
-        width: 65px;
-        height: 65px;
-    }
-
-    .premium-photo {
-        height: 500px;
-    }
-
-    .description-image {
-        width: 80px;
-        height: 80px;
-        padding: 20px;
-    }
-
-    .description-image img {
-        width: 40px;
-        height: 40px;
-    }
-
-    .h2-premium {
-        font-size: 50px;
-    }
-
-    .description-title {
-        font-size: 25px;
-    }
-
-    .description-text {
-        font-size: 22px;
-    }
-
-    .text-tracks h2, .text-courses h2 {
-        font-size: 40px;
-    }
-
-    .testimonials-card {
-        padding: 25px 9px 25px 25px;
-    }
-
-    .rewiew {
-        font-size: 17px;
-    }
-
-    .arrow-testimonials {
-        width: 120px;
-        height: 110px;
-        bottom: -110px;
-    }
-
-    .planet-testimonianls {
-        width: 100px;
-        height: 50px;
-        bottom: -100px;
     }
 
     .active-dot {
@@ -1236,6 +1113,21 @@ hr {
     .copy-right {
         font-size: 17px;
         padding: 17px 0 25px 0;
+    }
+}
+
+@media (max-width: 1650px) {
+    .tracks-cards {
+        flex-wrap: wrap;
+    }
+
+    .text-tracks p {
+        margin-bottom: 35px;
+    }
+
+    .arrow {
+        top: -620px;
+        right: -390px;
     }
 }
 
