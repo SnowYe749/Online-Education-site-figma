@@ -89,7 +89,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 5.1875rem clamp(2rem, 10.15625vw, 12.1875rem);;
+    padding: 5.1875rem clamp(2rem, 10.15625vw, 12.1875rem);
     background-color: var(--text-white2);
 }
 
@@ -125,7 +125,7 @@
 
 .ruler1 {
     position: absolute;
-    bottom: -110px;
+    bottom: -130px;
     left: 250px;
     width: clamp(8.3rem, 7.94vw, 9.538125rem);
     height: auto;
@@ -315,14 +315,14 @@
 }
 
 .text-block h2 {
-    font-size: 28px;
+    font-size: clamp(1.20rem, 1.45vw, 1.75rem);
     font-weight: 700;
     color: white;
     margin-bottom: 16px;
 }
 
 .text-block p {
-    font-size: 15px;
+    font-size: 0.9375rem;
     font-weight: 500;
     line-height: 28px;
     color: white;
@@ -331,7 +331,7 @@
 
 .our-tracks {
     margin-top: 63px;
-    padding: 0 195px;
+    padding: 0 clamp(2rem, 10.15625vw, 12.1875rem);
     width: 100%;  
 }   
 
@@ -491,8 +491,8 @@ hr {
 
 .premium-content {
     display: flex;
-    gap: 146px;
     justify-content: center;
+    gap: 146px;
     margin-top: 126px;
     padding: 79px 0 89px 0;
 }
@@ -505,45 +505,46 @@ hr {
     position: absolute;
     bottom: 0;
     left: -90px;
-    width: 93.51px;
-    height: 115.46px;
+    width: clamp(4.5rem, 4.8vw, 5.8444rem);
+    height: auto;
 }
 
 .premium-computer {
     position: absolute;
     top: 160px;
     left: -100px;
-    width: 102.05px;
-    height: 89.61px;
+    width: clamp(5rem, 5.3vw, 6.375rem);
+    height: auto;
 }
 
 .premium-lamp {
     position: absolute;
     left: 40px;
     top: 0;
-    width: 89.66px;
-    height: 91.72px;
+    width: clamp(4rem, 4.6vw, 5.6225rem);
+    height: auto;
 }
 
 .premium-atom {
     position: absolute;
     right: -80px;
     top: 10px;
-    width: 78.56px;
-    height: 86.47px;
+    width: clamp(4rem, 4.09vw, 4.91rem);
+    height: auto;
 }
 
 .premium-pencil {
     position: absolute;
     right: -85px;
     bottom: 100px;
-    width: 76.71px;
-    height: 76.71px;
+    width: clamp(3.75rem, 3.9vw, 4.794375rem);
+    height: auto;
 }
 
 .premium-photo {
+    width: 100%;
     max-width: 515px;
-    height: 644px;
+    height: auto;
     object-fit: cover;
     margin-bottom: -242px;
 }
@@ -551,7 +552,7 @@ hr {
 .h2-premium {
     width: 100%;
     max-width: 586px;
-    font-size: 69px;
+    font-size: clamp(3.5rem, 3.5vw, 4.3125rem);
     font-weight: 800;
     line-height: 135%;
     color: var(--text-dark-blue1);
@@ -581,14 +582,14 @@ hr {
 }
 
 .description-title {
-    font-size: 30px;
+    font-size: 1.875rem;
     font-weight: 500;
     line-height: 170%;
     color: var(--text-dark-blue1);
 }
 
 .description-text {
-    font-size: 26px;
+    font-size: 1.625rem;
     font-weight: 500;
     color: var(--text-gray1);
 }
@@ -603,7 +604,7 @@ hr {
 
 .text-testimonials h2 {
     font-family: "Poppins", sans-serif;
-    font-size: 40px;
+    font-size: clamp(1.875rem, 2.08vw, 2.5rem);
     font-weight: 600;
     line-height: 167.5%;
     letter-spacing: 2%;
@@ -696,16 +697,16 @@ hr {
     position: absolute;
     bottom: -160px;
     left: -200px;
-    width: 144.06px;
-    height: 138.51px;
+    width: clamp(7.25rem, 7.5vw, 9.00375rem);
+    height: auto;
 }
 
 .planet-testimonianls {
     position: absolute;
     bottom: -150px;
     right: -150px;
-    width: 120px;
-    height: 68px;
+    width: clamp(6rem, 0.39vw, 7.5rem);
+    height: auto;
 }
 
 .courses {
@@ -1011,108 +1012,12 @@ hr {
 }
 
 @media (max-width: 1830px) {
+    .skills {
+        margin-top: 0;
+    }
 
     .blocks {
-        max-width: 1200px;
-        padding: 50px 30px;
-    }
-
-    .text-block h2 {
-        font-size: clamp(1.25rem, 1.36vw, 1.5625rem);
-    }
-    
-    .text-tracks p {
-        font-size: 18px;
-        margin-bottom: 55px;
-    }
-
-    .premium-globe {
-        width: 85px;
-        height: 100px;
-    }
-
-    .premium-computer {
-        width: 90px;
-        height: 75px;
-    }
-
-    .active-dot {
-        width: 35px;
-        height: 10px;
-    }
-
-    .inactive-dot {
-        width: 10px;
-        height: 10px;
-    }
-
-    .text-courses p, .text-testimonials p {
-        font-size: 18px;
-        margin-bottom: 50px;
-    }
-
-    .courses-card {
-        max-width: 450px;
-    }
-
-    .h2-newsletter {
-        font-size: 35px;
-    }
-
-    .circle-newsletter-1, .circle-newsletter-2, .circle-newsletter-3, .circle-newsletter-4 {
-        width: 190px;
-        height: 190px;
-    }
-
-    .arrow-newsletter {
-        width: 130px;
-        height: 120px;
-    }
-
-    .lamp-newsletter {
-        width: 100px;
-        height: 95px;
-    }
-
-    .p-newsletter {
-        font-size: 18px;
-    }
-
-    .footer-links {
-        padding: 40px 180px;
-    }
-
-    .logo-footer h2 a {
-        font-size: 22px;
-    }
-
-    .book-store p {
-        font-size: 17px;
-    }
-
-    .footer-list {
-        gap: 100px;
-    }
-
-    .footer-column h2 {
-        margin-bottom: 25px;
-    }
-
-    .footer-column h2 a {
-        font-size: 22px;
-    }
-
-    .footer-column ul li {
-        margin-bottom: 24px;
-    }
-
-    .footer-column ul li a {
-        font-size: 17px;
-    }
-
-    .copy-right {
-        font-size: 17px;
-        padding: 17px 0 25px 0;
+        max-width: 1300px;
     }
 }
 
@@ -1128,6 +1033,18 @@ hr {
     .arrow {
         top: -620px;
         right: -390px;
+    }
+
+    .premium-photo img {
+        max-width: 400px;
+    }
+
+    .premium-computer {
+        left: 0;
+    }
+
+    .premium-globe {
+        left: -10px;
     }
 }
 
